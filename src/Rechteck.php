@@ -1,6 +1,6 @@
 <?php
-namespace Felixe08\Rechteck;
-class Flaeche
+namespace Felixe08\Rechtecke;
+class Rechteck
 {
     private $hoehe = 0.0;
     private $breite = 0.0;
